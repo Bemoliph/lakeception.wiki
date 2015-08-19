@@ -8,13 +8,13 @@ Now that the original Lakeception prototype is complete, it's time to make it in
 1. [Implement](#initial-implementation) the new design and release an initial playable version.
 
 ## Conceptual Design
-Herein are the designs for the Real Game, post-Great Refactoring.  They should be complete but concise!  Make sure to ask and clarify if something seems stupid or vague.
+Herein are the designs for the Real Game.  They should be complete but concise!  Make sure to ask and clarify if something seems stupid or vague.
 
 * A thing.
 * Another thing.
 
 ## Architectural Design
-The original Lakeception code is pretty smelly, so we should design a new architecture based entirely on the new direction, then borrow and refactor any prototype code that fits.  Some general things we should consider this time:
+The original Lakeception code is pretty smelly, so we should design a new architecture based on the new direction, then borrow and refactor any prototype code that fits.  Some general things we should consider this time:
 
 * **Automated Testing** for the basic parts.  It's hard to auto-test the "actual" game, but we can test some of the math.
 * **Automated Deployment** for playable versions of the game.  If even we have a hard time getting the game, RIP players.
@@ -23,7 +23,7 @@ The original Lakeception code is pretty smelly, so we should design a new archit
 
 And for things specific to games:
 
-* **Events** will probably help decouple things like the UI from the world.
+* An **event system** will probably help decouple things like the UI from the world.  PyGame [has one](https://www.pygame.org/docs/ref/event.html), including [event scheduling](https://www.pygame.org/docs/ref/time.html).
 
 ## Initial Implementation
 With a bunch of ideas and the basic architecture down, it's time to pick out what's essential to a first release and get it done!  Things that will help here:
