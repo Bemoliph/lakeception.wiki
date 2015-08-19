@@ -3,7 +3,7 @@
 ## Where do we go from here?
 Now that the original Lakeception prototype is complete, it's time to make it into an actual game.  This means following a few big steps, particularly:
 
-1. Plan an [initial conceptual design](#conceptual-design) to find our new direction.
+1. Design an [initial concept](#conceptual-design) to find our new direction.
 1. Plan the [corresponding architecture](#architectural-design), reusing prototype code only where it fits.
 1. [Implement](#initial-implementation) the new design and release an initial playable version.
 
