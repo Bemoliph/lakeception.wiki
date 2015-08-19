@@ -23,7 +23,7 @@ The original Lakeception code is pretty smelly, so we should design a new archit
 
 And for things specific to games:
 
-* An **event system** will probably help decouple things like the UI from the world.  PyGame [has one](https://www.pygame.org/docs/ref/event.html), including [event scheduling](https://www.pygame.org/docs/ref/time.html).
+* An **[[event system|Event-Handler]]** will probably help decouple things like the UI from the world.  PyGame [has one](https://www.pygame.org/docs/ref/event.html), including [event scheduling](https://www.pygame.org/docs/ref/time.html).
 
 ## Initial Implementation
 With a bunch of ideas and the basic architecture down, it's time to pick out what's essential to a first release and get it done!  Things that will help here:
