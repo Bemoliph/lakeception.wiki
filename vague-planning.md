@@ -8,7 +8,7 @@ Now that the original Lakeception prototype is complete, it's time to make it in
 1. [Implement](#initial-implementation) the new design and release an initial playable version.
 
 ## Conceptual Design
-Herein are the designs for the Real Game, post-Great Refactoring.  They should be concise(!) but complete.  Make sure to ask and clarify if something seems stupid or vague.
+Herein are the designs for the Real Game, post-Great Refactoring.  They should be complete but concise!  Make sure to ask and clarify if something seems stupid or vague.
 
 * A thing.
 * Another thing.
