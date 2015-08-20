@@ -1,5 +1,3 @@
-# Vague Planning
-
 ## Where do we go from here?
 Now that the original Lakeception prototype is complete, it's time to make it into an actual game.  This means following a few big steps, particularly:
 
