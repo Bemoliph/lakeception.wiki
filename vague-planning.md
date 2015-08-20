@@ -12,19 +12,27 @@ Herein are the designs for the Real Game.  They should be complete but concise! 
 * Another thing.
 
 ## Architectural Design
-The original Lakeception code is pretty smelly, so we should design a new architecture based on the new direction, then borrow and refactor any prototype code that fits.  Some general things we should consider this time:
+The original Lakeception code is pretty smelly, so we should design a new architecture based on the new direction, THEN borrow and refactor any prototype code that fits.  For this, we should probably:
+
+1. Draw basic **[system diagrams](https://en.wikipedia.org/wiki/System_context_diagram)**.  These are the high level "back of the envelope" kind, nothing excessive like UML.
+1. **Commit stubs** of classes, functions, and interfaces we agree on for easy starting points.
+
+### Things to consider
+In general:
 
 * **Automated Testing** for the basic parts.  It's hard to auto-test the "actual" game, but we can test some of the math.
 * **Automated Deployment** for playable versions of the game.  If even we have a hard time getting the game, RIP players.
 * **Committing Stubs** for classes and functions as part of the planning.
 * **Issue Tracking** for features AND bugs.  This will essentially become our task list (via milestones, below).
 
-And for things specific to games:
+Game specific:
 
-* An **[[event system|Event-Handler]]** will probably help decouple things like the UI from the world and have better generally internal messaging.
+* An **[[event system|Event-Handler]]** will help with decoupling and generally provide better internal messaging.
 
-## Initial Implementation
-With a bunch of ideas and the basic architecture down, it's time to pick out what's essential to a first release and get it done!  Things that will help here:
+## Implementation
+With a bunch of ideas and the basic architecture down, it's time to get it done!
 
-* **Milestones** with particular feature lists, as built from issue tracker tickets.  GitHub already supports this, so we just have to decide what goes where and label it.
-* **Code ~~Reviews~~ Spas** to clean our code and learn cool tricks.  We should schedule a regular interval where everyone can sit together and talk about it.
+1. Extract tasks to the **issue tracker**, whether features, bug fixes, or refactorings.
+1. Build a **milestone** with a particular feature list that forms a solid release and crunch through it!
+1. Occasionally hold a **code ~~review~~ spa** to make sure we're awesome, probably shortly before releasing.
+1. Release said awesome!
