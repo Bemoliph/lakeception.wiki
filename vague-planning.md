@@ -14,16 +14,14 @@ Herein are the designs for the Real Game.  They should be complete but concise! 
 ## Architectural Design
 The original Lakeception code is pretty smelly, so we should design a new architecture based on the new direction, THEN borrow and refactor any prototype code that fits.  For this, we should probably:
 
-1. Draw basic **[system diagrams](https://en.wikipedia.org/wiki/System_context_diagram)**.  These are the high level "back of the envelope" kind, nothing excessive like UML.
-1. **Commit stubs** of classes, functions, and interfaces we agree on for easy starting points.
+1. Draw **[system diagrams](https://en.wikipedia.org/wiki/System_context_diagram)**.  These are the high level "back of the envelope" kind, nothing excessive like UML.
+1. **Commit stubs** of required classes and functions for easy starting points.
 
 ### Things to consider
 In general:
 
 * **Automated Testing** for the basic parts.  It's hard to auto-test the "actual" game, but we can test some of the math.
 * **Automated Deployment** for playable versions of the game.  If even we have a hard time getting the game, RIP players.
-* **Committing Stubs** for classes and functions as part of the planning.
-* **Issue Tracking** for features AND bugs.  This will essentially become our task list (via milestones, below).
 
 Game specific:
 
