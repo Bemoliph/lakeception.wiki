@@ -13,6 +13,8 @@ Lakeception should be ~~WATERWORLD 2016~~ a simple simulation of an ocean-domina
 ### Ships
 Ships are the main controllable entity. They come in various sizes with different speeds and cargo capacities.
 
+Upon starting the game you have to name your ship. This is done for every ship you acquire. (_Although there might be a generated placeholder name in place for each ship should you not care to name it yourself?_)
+
 Movement is along a given vector at a set rate according to the ship speed.  There is no wind(?), so any ship can travel in any direction.
 
 Ships sink and leave wreckage when sufficiently damaged.  This may be indicated by flotsam, protruding masts in shallow water, etc.  Wreckage can be salvaged to retrieve lost cargo.
